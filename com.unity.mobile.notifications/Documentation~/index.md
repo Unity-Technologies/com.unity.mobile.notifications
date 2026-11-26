@@ -28,7 +28,7 @@ The runtime notification APIs are split into two parts for both Android and iOS.
 *   iOS:
     *   Use the Apple Push Notification Service (APNs) to receive remote notifications.
     *   Modify remote notification content if the device receives notifications from other apps while your app is running.
-    *   Group notifications into threads (only supported on iOS 12+).
+    *   Group notifications into threads.
     *   Add attachments to notifications.
     *   Support for notification actions.
 
