@@ -2,7 +2,7 @@
 
 The Unity Mobile Notifications package adds support for scheduling local one-time or repeatable notifications on Android and iOS.
 
-Notification functionality works differently on Android and iOS platforms. The mobile notifications package provides features in three sets of APIs for your convenience.
+Notification functionality in many aspects works differently on Android and iOS platforms. The mobile notifications package provides features in three sets of APIs for your convenience. The common part is wrapped by `Unified` set of APIs, it is a recommended starting point. Android and iOS specific APIs should only be used to make use of a particular features that is only available on one platform, but not the other.
 
 * [Android](Android.md) specific APIs in `Unity.Notifications.Android` namespace.
 * [iOS](iOS.md) specific APIs in `Unity.Notifications.iOS` namespace.
