@@ -21,6 +21,7 @@ var args = NotificationCenterArgs.Default;
 args.AndroidChannelId = "default";
 args.AndroidChannelName = "Notifications";
 args.AndroidChannelDescription = "Main notifications";
+args.AndroidSmallIcon = "notification_icon";  // Optional. Will use app icon if not provided.
 NotificationCenter.Initialize(args);
 ```
 
