@@ -6,6 +6,7 @@ All notable changes to this package will be documented in this file.
 
 ### Fixes:
 - Fixed NullReferenceException in unified Notification in Editor with active platform other than Android or iOS.
+- Fixed possible NullReferenceException in Notification Settings when using Undo or Redo.
 - [iOS] Fixed ArgumentOutOfRangeException in iOSNotificationCalendarTrigger time zone conversion when using Feb 29 without specifying year.
 - [iOS] Increase randomness of iOS auto-generated iOS notification identifiers.
 
