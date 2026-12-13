@@ -4,6 +4,10 @@ All notable changes to this package will be documented in this file.
 
 ## [Unreleased]
 
+### Changes & Improvements:
+
+- Add skill to guide AI agents towards recommended APIs and settings.
+
 ### Fixes:
 - Fixed NullReferenceException in unified Notification in Editor with active platform other than Android or iOS.
 - Fixed possible NullReferenceException in Notification Settings when using Undo or Redo.
